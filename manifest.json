@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GITAM Auto Login",
+  "version": "1.0",
+  "description1": "Auto fills captcha and logs in to GITAM portal.",
+  "description2": "Private Extension - Usage allowed, copying prohibited © K. Venkatesh Akhil",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://login.gitam.edu/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://login.gitam.edu/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
